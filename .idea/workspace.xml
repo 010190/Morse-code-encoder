@@ -1,0 +1,1042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bdec15b0-5f09-40c4-8b4a-a1f0491cad75" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Calculator Suite.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Deklaracja-rezygnacji-z-członkostwa.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Machine Learning with Python Cookbook_ Practical Solutions from Preprocessing to Deep Learning ( PDFDrive ).pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Postman Agent.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Postman.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PyCharm Community Edition 2024.1.4.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../PycharmProjects.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Thonny.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Visual Studio Code.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/--zadanie.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/AIT.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/AIT_kompilacja.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/temp/Pytania + odpowiedzi sprzed paru lat (Naprawiony).docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/temp/combined1.doc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/temp/combined2.doc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/temp/jam.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/temp/z odp.doc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/1.PNG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test/odp.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test1/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test1/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test1/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test1/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test1/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test2/1.PNG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test2/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test2/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test2/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test2/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test3/odpowiedzi moje i Asi.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_1/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_1/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_1/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_1/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_1/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_2/1.PNG" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_2/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_2/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_2/4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_2/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_3/1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_3/2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_3/3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/egzaminWillyPicard2014/AIT/test_3/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/notatki z ait.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/AIT/pytania ait2.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project.7z" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project/Airline passenger satisfaction project.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project/Airplane project/Airplane project/airplane satisfaction project.ipynb" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project/Airplane project/Airplane project/test.xls" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Airplane project/Airplane project/Airplane project/train.xls" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/BD_egzamin.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/Bazydanych-egzamin2012ostatnia_wersja-1.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/Kolokwium nr1 Wilusz.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1_100%.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170257.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170303.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170313.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170330.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170340.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium1wilusz2017/IMG_20171127_170351.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2materialy/Bazy-Danych.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2materialy/KOLO2_ZESTAW1.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2materialy/ROZWIAZANIA-2015-01-24.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2materialy/ZESTAW2.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2wilusz/Kolokwium nr2 Wilusz B.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Bazy danych/sem5bazy/kolokwium2wilusz/Kolokwium nr2 Wilusz gr A.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/Birthday+Wisher+(Day+32)+start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/Birthday Wisher (Day 32) start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start (1)/Birthday Wisher (Day 32) start/quotes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/Birthday+Wisher+(Day+32)+start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/Birthday Wisher (Day 32) start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/Birthday Wisher (Day 32) start/quotes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Birthday+Wisher+(Day+32)+start/Kosz — skrót.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/Day+5+Password+Generator+Project+Code.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Day+5+Password+Generator+Project+Code/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Finanse.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Konsumpcja Piwa w Polsce.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Konsumpcja Piwa w Polsce.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Le centre commercial.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/Mail+Merge+Project+Start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Aang.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Appa.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Input/Letters/starting_letter.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Input/Names/invited_names.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Katara.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Momo.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Aang.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Appa.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Katara.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Momo.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Sokka.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Toph.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Uncle Iroh.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/Zuko.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/example.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Output/ReadyToSend/name.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Sokka.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Toph.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Uncle Iroh.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/Zuko.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/Mail Merge Project Start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/._Mail Merge Project Start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/._Input" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/._Output" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/._main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Input/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Input/._Letters" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Input/._Names" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Input/Letters/._starting_letter.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Input/Names/._invited_names.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Output/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Output/._ReadyToSend" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Mail+Merge+Project+Start/__MACOSX/Mail Merge Project Start/Output/ReadyToSend/._example.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/NATO+Phonetic+Alphabet+for+the+Code+Exercise.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/nato_phonetic_alphabet.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/poetry.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO+Phonetic+Alphabet+for+the+Code+Exercise/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/NATO-alphabet-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/NATO-alphabet-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/NATO-alphabet-start/nato.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/NATO-alphabet-start/NATO-alphabet-start/nato_phonetic_alphabet.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/100DaysOfCode.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Coffee Machine Program Requirements.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Konsumpcja-Piwa-w-Polsce.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Projekt-ekonometryczny-3.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/Snake+Project+Code+from+Day+21.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/food.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/scoreboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/Snake+Project+Code+from+Day+21/snake.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/.idea/oop-coffee-machine-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/coffee_maker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/menu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/oop-coffee-machine-start/money_machine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/quiz-game-start.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/.idea/turtle-crossing-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/car_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/player.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Nowy folder/turtle-crossing-start/scoreboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Project" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Projekt ekonometryczny (2).xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Projekt ekonometryczny 11.xlsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Projektowanie systemów informatycznych1.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/Solution+-+birthday-wisher-end.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/birthdays.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/letter_templates/letter_1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/letter_templates/letter_2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/letter_templates/letter_3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+birthday-wisher-end/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/.idea/Solution+-+password-manager-improved-end.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/poetry.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+password-manager-improved-end/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/Solution+-+pong-game-final (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/ball.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/paddle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+pong-game-final (1)/scoreboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/Solution+-+turtle-crossing-final.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/car_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/player.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Solution+-+turtle-crossing-final/scoreboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Story" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Volcano Veles.lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Volcano_Veles_Software.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/Volcano_Veles_Software/Volcano Veles Software.[20230217].exe" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/3.10.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/ala_ma_kota.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/file.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zad1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.3.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.4.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.5.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.6.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.7.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.8.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 3.9.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 4.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadania/zadanie 4.2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie 3.1 (2).xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie 3.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie 4.1.1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie 4.1.2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 16.10/zadanie2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 30.10.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 30.10/zadanie 2.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe 30.10/zadanie1.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/XML1_files/zadanie domowe.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/ait3.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/NOTICE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/m2.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/mvn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/mvn.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/mvnDebug" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/mvnDebug.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/bin/mvnyjp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/boot/plexus-classworlds-2.8.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/boot/plexus-classworlds.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/conf/logging/simplelogger.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/conf/settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/conf/toolchains.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/aopalliance-1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/aopalliance.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/commons-cli-1.8.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/commons-cli.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/commons-codec-1.17.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/commons-codec.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/ext/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/ext/hazelcast/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/ext/redisson/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/failureaccess-1.0.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/failureaccess.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/guava.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/guice-5.1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/guice.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/httpclient-4.5.14.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/httpclient.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/httpcore-4.4.16.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/httpcore.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi-2.4.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi-native/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi-native/Windows/arm64/libjansi.so" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi-native/Windows/x86/jansi.dll" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi-native/Windows/x86_64/jansi.dll" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jansi.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/javax.annotation-api-1.3.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/javax.annotation-api.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/javax.inject-1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/javax.inject.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jcl-over-slf4j-1.7.36.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/jcl-over-slf4j.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-artifact-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-builder-support-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-compat-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-core-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-embedder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-model-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-model-builder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-plugin-api-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-repository-metadata-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-api-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-connector-basic-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-impl-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-named-locks-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-provider-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-spi-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-transport-file-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-transport-http-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-transport-wagon-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-resolver-util-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-settings-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-settings-builder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-shared-utils-3.4.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/maven-slf4j-provider-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/org.eclipse.sisu.inject-0.9.0.M3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/org.eclipse.sisu.inject.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/org.eclipse.sisu.plexus-0.9.0.M3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/org.eclipse.sisu.plexus.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-cipher-2.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-cipher.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-component-annotations-2.1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-component-annotations.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-interpolation-1.27.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-interpolation.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-sec-dispatcher-2.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-sec-dispatcher.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-utils-3.5.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-utils.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-xml-3.0.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/plexus-xml.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/slf4j-api-1.7.36.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/slf4j-api.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/wagon-file-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/wagon-http-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/wagon-http-shared-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin — kopia/apache-maven-3.9.9/lib/wagon-provider-api-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9-bin.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/NOTICE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/m2.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/mvn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/mvn.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/mvnDebug" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/mvnDebug.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/bin/mvnyjp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/boot/plexus-classworlds-2.8.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/boot/plexus-classworlds.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/conf/logging/simplelogger.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/conf/settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/conf/toolchains.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/aopalliance-1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/aopalliance.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/commons-cli-1.8.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/commons-cli.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/commons-codec-1.17.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/commons-codec.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/ext/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/ext/hazelcast/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/ext/redisson/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/failureaccess-1.0.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/failureaccess.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/guava-33.2.1-jre.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/guava.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/guice-5.1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/guice.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/httpclient-4.5.14.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/httpclient.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/httpcore-4.4.16.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/httpcore.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi-2.4.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi-native/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi-native/Windows/arm64/libjansi.so" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi-native/Windows/x86/jansi.dll" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi-native/Windows/x86_64/jansi.dll" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jansi.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/javax.annotation-api-1.3.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/javax.annotation-api.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/javax.inject-1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/javax.inject.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jcl-over-slf4j-1.7.36.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/jcl-over-slf4j.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-artifact-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-builder-support-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-compat-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-core-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-embedder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-model-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-model-builder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-plugin-api-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-repository-metadata-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-api-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-connector-basic-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-impl-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-named-locks-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-provider-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-spi-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-transport-file-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-transport-http-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-transport-wagon-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-resolver-util-1.9.22.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-settings-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-settings-builder-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-shared-utils-3.4.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/maven-slf4j-provider-3.9.9.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/org.eclipse.sisu.inject-0.9.0.M3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/org.eclipse.sisu.inject.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/org.eclipse.sisu.plexus-0.9.0.M3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/org.eclipse.sisu.plexus.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-cipher-2.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-cipher.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-component-annotations-2.1.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-component-annotations.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-interpolation-1.27.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-interpolation.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-sec-dispatcher-2.0.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-sec-dispatcher.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-utils-3.5.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-utils.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-xml-3.0.1.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/plexus-xml.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/slf4j-api-1.7.36.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/slf4j-api.license" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/wagon-file-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/wagon-http-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/wagon-http-shared-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/apache-maven-3.9.9/lib/wagon-provider-api-3.5.3.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/birthday-wisher-extrahard-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/birthdays.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/letter_templates/letter_1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/letter_templates/letter_2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/letter_templates/letter_3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start (1)/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/birthday-wisher-extrahard-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/birthdays.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/letter_templates/letter_1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/letter_templates/letter_2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/letter_templates/letter_3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-extrahard-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/birthday-wisher-normal-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/birthdays.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/letter_templates/letter_1.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/letter_templates/letter_2.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/letter_templates/letter_3.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/birthday-wisher-normal-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/data.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/day-25-solution-us-states-game-end.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/50_states.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/blank_states_img.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-solution-us-states-game-end/states_to_learn.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/day-25-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/2018.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/colors.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/squirels.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-start/weather_data.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/day-25-us-states-game-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/50_states.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/blank_states_img.gif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day-25-us-states-game-start/states_to_learn" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/day49.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/ekonom.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/enltrc.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/flash-card-project-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/corected.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/data/french_words.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/data/words_to_learn.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/images/card_back.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/images/card_front.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/images/right.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/images/wrong.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start (1)/words_to_learn.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/flash-card-project-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/data/french_words.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/data/words_to_learn.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/dump.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/images/card_back.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/images/card_front.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/images/right.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/images/wrong.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flash-card-project-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/flight-deals-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/._flight-deals-start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._data_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._flight_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._flight_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/__MACOSX/flight-deals-start/._notification_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/flight-deals-start/data_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/flight-deals-start/flight_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/flight-deals-start/flight_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/flight-deals-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start (1)/flight-deals-start/notification_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/flight-deals-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/._flight-deals-start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._data_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._flight_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._flight_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/__MACOSX/flight-deals-start/._notification_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/data_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/flight_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/flight_search.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/flight-deals-start/flight-deals-start/notification_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/interpretacjac.rtf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/issoverhead-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/issoverhead-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/jackson-annotations-2.18.2 (1).jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/jackson-databind-2.18.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/json-20250107.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/kanye-quotes-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/background.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/kanye.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start (1)/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/kanye-quotes-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/background.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/kanye.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kanye-quotes-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/kodzikkkk.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/marki do sprawdzenia.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/notatki do prezetnacji.rtf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/notatki z baz.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/notatki z pem.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/.idea/oop-coffee-machine-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/coffee_maker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/menu.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/oop-coffee-machine-start/money_machine.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/.idea/password-manager-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/data.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/data.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/day30.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/logo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/password-manager-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/.idea/pomodoro-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/pomodoro-start/tomato.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/.idea/quiz-game-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/question_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quiz-game-start/quiz_brain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizy_fai.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/.idea/quizzler-app-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/images/false.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/images/true.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/question_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/quiz_brain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start (1)/ui.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/.idea/quizzler-app-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/images/false.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/images/true.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/question_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/quiz_brain.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/quizzler-app-start/ui.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/FINANSEIIkołoRój.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/Fianse_2020_2021.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/Finanse II koło 2013.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/Finanse II koło.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/Finanse-2020-baza-pytańkahhot-przykładowe-pytania.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/1 2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/11 12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/13 14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/15 16.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/17 18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/19 20.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/21.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/22.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/23 24.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/25 26.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/27 28.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/29 30.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/3 4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/5 6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/7 8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/egzamin2020/9 10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/finansekol.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem4finanse/finansekol2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/DPUFokarium.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/EB_zajecia9.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/IMG_20151201_163511[1].jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/IMG_20151208_164148[1].jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/PSI - KŁIZ v1.1.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/diag_aktywnosci.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/diagramy_stanow.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/egzamin2015/pytania.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/egzamin2017.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/egzamin2018.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/egzamincwiczenia2016.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/Egzamin-Opracowanie (1).docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/PSI-kolokwium.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/PSIwykład-converted-compressed.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/kolokwium2020Szmydt.bmp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/kolokwiumStolarski2021.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/inne/zadaniaStolarski.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/kolokwium2018/kolokwium próbne.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/kolokwium2018/kolokwiumstolara.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/kolokwium2019Stolarski/Grupa I.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/kolokwium2019Stolarski/Grupa II.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/sem5psi1/model_domeny.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/.idea/stock-news-extrahard-start (1).iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/__MACOSX/._stock-news-extrahard-start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/__MACOSX/stock-news-extrahard-start/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/__MACOSX/stock-news-extrahard-start/._.project_config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/__MACOSX/stock-news-extrahard-start/._main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/stock-news-extrahard-start/.project_config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start (1)/stock-news-extrahard-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/.idea/stock-news-extrahard-start.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/__MACOSX/._stock-news-extrahard-start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/__MACOSX/stock-news-extrahard-start/._.DS_Store" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/__MACOSX/stock-news-extrahard-start/._.project_config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/__MACOSX/stock-news-extrahard-start/._main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/stock-news-extrahard-start/.project_config" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/stock-news-extrahard-start/hints.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/stock-news-extrahard-start/stock-news-extrahard-start/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/t.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/toni/plyk.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/toni/test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/toni/test1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/twilio_2FA_recovery_code.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadaniaFABISZ PSI.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadanie domowe/JSON1.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadanie domowe/JSON2.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadanie domowe/file.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadanieDomowe.rar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cos/zadanieDomowe.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../desktop.ini" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../jackson-core-2.18.2.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/portfolio.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/2. Historia sztucznej inteligencji.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Badania-Operacyjne-M.-Anholcer.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Co jeszcze ująć.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/NOTATNI 3 V9.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Plan pisania pracy.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Praca licencjacka.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Praca licencjacka2.docx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Praca licencjacka2.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Struktura pracy (3).odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/Szanowna Pani Doktor,.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/artykuł bez możliwości dodania do zotero.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/linki do pracy licencjackiej.rtf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki 3v6.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki 3v7.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki 3v8.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki do rozdialu 3v3.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki do rozdizalu 3 v5.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki do rozdzialu 3 v2.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki do rozdzialu 3.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki do rozdzialu 3v3.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/notatki.rtf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/plan na prafce.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../praca licencjacka/quizzler-app-start (1).zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Day 15.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Day 20.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Day 22.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Day 24.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Day 29.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/WANZEpzvc fysq zlms gkpg.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.0+Bootstrap+Intro/11.0 Bootstrap Intro/flower.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.0+Bootstrap+Intro/11.0 Bootstrap Intro/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.0+Bootstrap+Intro/11.0 Bootstrap Intro/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.0+Bootstrap+Intro/11.0 Bootstrap Intro/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/box-seam.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/briefcase.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/bus-front.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/chat-square-heart.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/chevron-right.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/couple.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/dog.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/family.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/moving-van.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/11.2+Bootstrap+Components/11.2 Bootstrap Components/website-text.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.1+Heading+Element/2.1 Heading Element/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.1+Heading+Element/2.1 Heading Element/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.1+Heading+Element/2.1 Heading Element/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.2+Paragraph+Element/2.2 Paragraph Element/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.2+Paragraph+Element/2.2 Paragraph Element/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.2+Paragraph+Element/2.2 Paragraph Element/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.3+Void+Elements/2.3 Void Elements/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.3+Void+Elements/2.3 Void Elements/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.3+Void+Elements/2.3 Void Elements/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.4+Movie+Ranking+Project/2.4 Movie Ranking Project/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.4+Movie+Ranking+Project/2.4 Movie Ranking Project/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/2.4+Movie+Ranking+Project/2.4 Movie Ranking Project/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.0+List+Elements/3.0 List Elements/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.0+List+Elements/3.0 List Elements/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.0+List+Elements/3.0 List Elements/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.1+Nesting+and+Indentation/3.1 Nesting and Indentation/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.1+Nesting+and+Indentation/3.1 Nesting and Indentation/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.1+Nesting+and+Indentation/3.1 Nesting and Indentation/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.2+Anchor+Elements/3.2 Anchor Elements/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.2+Anchor+Elements/3.2 Anchor Elements/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.2+Anchor+Elements/3.2 Anchor Elements/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.3+Image+Elements/3.3 Image Elements/goal1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.3+Image+Elements/3.3 Image Elements/goal2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.3+Image+Elements/3.3 Image Elements/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.3+Image+Elements/3.3 Image Elements/solution1.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.3+Image+Elements/3.3 Image Elements/solution2.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.4+Birthday+Invite+Project/3.4 Birthday Invite Project/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.4+Birthday+Invite+Project/3.4 Birthday Invite Project/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/3.4+Birthday+Invite+Project/3.4 Birthday Invite Project/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/Solution/external.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/Solution/inline.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/Solution/internal.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/Solution/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/Solution/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/external.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/inline.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/internal.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.1+Adding+CSS/5.1. Adding CSS/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.3+CSS+Selectors/5.3 CSS Selectors/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.3+CSS+Selectors/5.3 CSS Selectors/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.3+CSS+Selectors/5.3 CSS Selectors/solution/solution-style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.3+CSS+Selectors/5.3 CSS Selectors/solution/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.3+CSS+Selectors/5.3 CSS Selectors/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/assets/images/blue.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/assets/images/green.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/assets/images/orange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/assets/images/red.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/assets/images/yellow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/assets/images/blue.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/assets/images/green.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/assets/images/orange.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/assets/images/red.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/assets/images/yellow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/5.4 Color Vocab Project/solution/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/5.4+Color+Vocab+Project/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.0+CSS+Colors/6.0 CSS Colors/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.0+CSS+Colors/6.0 CSS Colors/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.0+CSS+Colors/6.0 CSS Colors/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.1+Font+Properties/6.1 Font Properties/font-family.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.1+Font+Properties/6.1 Font Properties/font-size.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.1+Font+Properties/6.1 Font Properties/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.1+Font+Properties/6.1 Font Properties/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.1+Font+Properties/6.1 Font Properties/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.3+CSS+Box+Model/6.3 CSS Box Model/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.3+CSS+Box+Model/6.3 CSS Box Model/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.3+CSS+Box+Model/6.3 CSS Box Model/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/assets/images/daenerys.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/goal.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/solution/assets/images/daenerys.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/solution/solution.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/solution/solution.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/6.4 Motivation Meme Project/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/Web Development Projects/6.4+Motivation+Meme+Project/kastet.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 17.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 26.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 27.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 28.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 30.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 32.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 33.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 34.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 35.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 37.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 39.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 41.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 42.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 43.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 44.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 45 — skrót .lnk" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 45.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 46.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 47.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 49.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 51.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 52.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 53.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 54.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 55.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 57.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 58.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 59.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 60.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 61.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 62.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 63.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 64.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 65.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 66.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 67.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 69.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 70.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 72.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 73.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 74.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/day 75.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../python/python.odt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../~$ centre commercial.docx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="31EBrXZEf1nCpQsZl4drgp74tlg" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-PY-243.22562.220" />
+        <option value="bundled-python-sdk-0fc6c617c4bd-9a18a617cbe4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bdec15b0-5f09-40c4-8b4a-a1f0491cad75" name="Changes" comment="" />
+      <created>1755079550258</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755079550258</updated>
+      <workItem from="1755079551290" duration="1667000" />
+      <workItem from="1755161105197" duration="2910000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/portfolio$main.coverage" NAME="main Coverage Results" MODIFIED="1755163309112" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
